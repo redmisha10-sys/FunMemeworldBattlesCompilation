@@ -1749,7 +1749,9 @@ function spawnReinforcements() {
     }
     else if (activeScenario === 'bobrinsk') {
         addLine(units, "sphynx_infantry", "enemy", 14 / Math.sqrt(currentWave), 30, 10, 870, 10);
-        addLine(units, "sphynx_infantry", "enemy", 14 / Math.sqrt(currentWave), 30, 540, 870, 540);
+        addLine(units, "sphynx_infantry", "enemy", 14 / Math.sqrt(currentWave), 30, 480, 870, 480);
+        addLine(units, "sphynx_infantry", "enemy", 8 / Math.sqrt(currentWave), 30, 0, 30, 480);
+        addLine(units, "sphynx_infantry", "enemy", 8 / Math.sqrt(currentWave), 800, 0, 830, 480);
         addLine(units, "beaver_infantry", "player", 14 / Math.sqrt(currentWave), 100, 200, 300, 300);
         if (currentWave === 8) {
             // NEW: milestone spawns bypass decay
