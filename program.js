@@ -1297,7 +1297,7 @@ function startBattle(scenarioKey) {
             addLine(units, "human_infantry", "player", 20, 50, 100, 50, 400);
             addLine(units, "golem_infantry", "player", 12, 100, 150, 100, 350);
             addLine(units, "me_armored_car", "player", 6, 120, 180, 120, 320);
-            addLine(units, "me_medium_tank", "player", 4, 150, 200, 150, 300);
+            addLine(units, "me_medium_tank", "player", 1, 150, 200, 150, 300);
         } else if (scenarioKey === "chornoorlynsk") {
             currentAIBehavior = 'defensive';
             battleTitle.textContent = "Battle for Chornoorlynsk. War for Retborian heritage. Winter of 2022-2023";
@@ -1477,7 +1477,7 @@ else if (scenarioKey === "pelmenorezh") {
             // --- ENEMY (3D Empire Defenders) ---
             addLine(units, "td_human_infantry", "enemy", 15, 400, 100, 400, 450);
             addLine(units, "td_cat_infantry", "enemy", 15, 450, 100, 450, 450);
-            addLine(units, "td_heavy_tank", "enemy", 5, 650, 200, 650, 350);
+            addLine(units, "td_heavy_tank", "enemy", 13, 650, 200, 650, 350);
             addLine(units, "td_human_infantry", "enemy", 50, 750, 150, 850, 400);
 
             // --- ALLY (Ghoule Rebels inside the city) ---
@@ -1723,8 +1723,8 @@ function spawnReinforcements() {
     } 
     else if (activeScenario === 'adriatic_finfog') {
         if (currentWave % 2 === 0) {
-            addLine(units, "td_heavy_tank", "enemy", 1 / Math.sqrt(currentWave), 800, 200, 800, 300);
-            addLine(units, "td_cat_infantry", "enemy", 8 / Math.sqrt(currentWave), 600, 100, 600, 400);
+            addLine(units, "td_heavy_tank", "enemy", 3 / Math.sqrt(currentWave), 800, 200, 800, 300);
+            addLine(units, "td_cat_infantry", "enemy", 11 / Math.sqrt(currentWave), 600, 100, 600, 400);
         }
         
         addLine(units, "ghoul_landing", "player", 12 / Math.sqrt(currentWave), 200, 150, 200, 400);
@@ -1966,18 +1966,18 @@ addLine(units, "red_order_infantry", "enemy", 5-(Math.sqrt(currentWave)/2), 50, 
         
         let randX = getRandomInteger(100, 600);
         let randY = getRandomInteger(50, 350);
-        addLine(units, "floppa_rebel", "enemy", rebelMobSize, randX, randY, randX + 250, randY + Math.random() * 100);
+        addLine(units, "floppa_rebel", "enemy", 20, randX, randY, randX + 250, randY + Math.random() * 100);
         
         let randX2 = getRandomInteger(50, 300);
         let randY2 = getRandomInteger(50, 450);
-        addLine(units, "floppa_ambusher", "enemy", ambusherSize, randX2, randY2, randX2 + 25, randY2 + 50);
+        addLine(units, "floppa_ambusher", "enemy", 25, randX2, randY2, randX2 + 25, randY2 + 50);
         
         if (currentWave % 3 === 0) {
-            addLine(units, "floppa_heavy_rebel", "enemy", heavyRebelSize, getRandomInteger(400, 850), getRandomInteger(100, 400), getRandomInteger(400, 850), getRandomInteger(100, 400));
+            addLine(units, "floppa_heavy_rebel", "enemy", 15, getRandomInteger(400, 850), getRandomInteger(100, 400), getRandomInteger(400, 850), getRandomInteger(100, 400));
         }
 
         let playerInfSize = 5 + (currentWave / 2);
-        addLine(units, "human_infantry", "player", playerInfSize, 20, 150, 20, 350);
+        addLine(units, "human_infantry", "player", 8, 20, 150, 20, 350);
         
         if (currentWave % 2 === 0) {
             addLine(units, "golem_infantry", "player", 3, 40, 200, 40, 300);
@@ -1991,7 +1991,7 @@ addLine(units, "red_order_infantry", "enemy", 5-(Math.sqrt(currentWave)/2), 50, 
             addLine(units, "doge_infantry", "ally", 1/ Math.sqrt(currentWave), getRandomInteger(200, 870), getRandomInteger(20, 300), getRandomInteger(200, 870), getRandomInteger(20, 300));
             addLine(units, "doge_infantry", "ally", 2/ Math.sqrt(currentWave), getRandomInteger(200, 870), getRandomInteger(20, 300), getRandomInteger(200, 870), getRandomInteger(20, 300));
             addLine(units, "doge_infantry", "ally", 1/ Math.sqrt(currentWave), getRandomInteger(200, 870), getRandomInteger(20, 300), getRandomInteger(200, 870), getRandomInteger(20, 300));
-            addLine(units, "floppa_infantry", "ally", 4/ Math.sqrt(currentWave), getRandomInteger(200, 870), getRandomInteger(20, 50), getRandomInteger(200, 870), getRandomInteger(20, 50));
+            addLine(units, "floppa_infantry", "enemy", 5/ Math.sqrt(currentWave), getRandomInteger(200, 870), getRandomInteger(20, 50), getRandomInteger(200, 870), getRandomInteger(20, 50));
         }
     }
 }
