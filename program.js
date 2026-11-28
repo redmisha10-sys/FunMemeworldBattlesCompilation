@@ -1723,11 +1723,11 @@ function spawnReinforcements() {
     } 
     else if (activeScenario === 'adriatic_finfog') {
         if (currentWave % 2 === 0) {
-            addLine(units, "td_heavy_tank", "enemy", 2 / Math.sqrt(currentWave), 800, 200, 800, 300);
+            addLine(units, "td_heavy_tank", "enemy", 1 / Math.sqrt(currentWave), 800, 200, 800, 300);
             addLine(units, "td_cat_infantry", "enemy", 8 / Math.sqrt(currentWave), 600, 100, 600, 400);
         }
         
-        addLine(units, "ghoul_landing", "player", 8 / Math.sqrt(currentWave), 200, 150, 200, 400);
+        addLine(units, "ghoul_landing", "player", 12 / Math.sqrt(currentWave), 200, 150, 200, 400);
         
         if (currentWave % 3 === 0) {
             addLine(units, "ghoul_rebel", "ally", 6 / Math.sqrt(currentWave), 550, 200, 650, 300);
@@ -1895,12 +1895,12 @@ addLine(units, "red_order_infantry", "enemy", 5-(Math.sqrt(currentWave)/2), 50, 
         
         
         if (currentWave % 2 === 0) {
-            addLine(units, "hecker_ak_infantry", "enemy", 40, 200, 20, 650, 20);
+            addLine(units, "hecker_ak_infantry", "enemy", 30, 200, 20, 650, 20);
         }
         
         // Tanks are rare now (they already lost 2 in the lore)
         if (currentWave % 4 === 0) {
-            addLine(units, "hecker_win_tank", "enemy", 10, 200, 300, 600, 300);
+            addLine(units, "hecker_win_tank", "enemy", 6, 200, 300, 600, 300);
         }
         
         // Desperate helicopter runs
@@ -1961,8 +1961,8 @@ addLine(units, "red_order_infantry", "enemy", 5-(Math.sqrt(currentWave)/2), 50, 
     }
     else if (activeScenario === 'liagushansk_uprising') {
         let rebelMobSize = 60/ Math.sqrt(currentWave);
-        let ambusherSize = 5 / Math.sqrt(currentWave);
-        let heavyRebelSize = 6 / Math.sqrt(currentWave);
+        let ambusherSize = 50 / Math.sqrt(currentWave);
+        let heavyRebelSize = 25 / Math.sqrt(currentWave);
         
         let randX = getRandomInteger(100, 600);
         let randY = getRandomInteger(50, 350);
