@@ -1450,26 +1450,14 @@ else if (scenarioKey === "pelmenorezh") {
             addLine(units, "fe_infantry", "player", 10, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
             addLine(units, "fe_fist", "player", 10, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
             addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "fe_fist", "player", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "human_infantry", "ally", 20, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
+           
+            addLine(units, "human_infantry", "ally", 5, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
             addLine(units, "mssr_fist", "enemy", 10, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
             addLine(units, "mssr_fist", "enemy", 5, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
             addLine(units, "mssr_fist", "enemy", 4, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
             addLine(units, "mssr_fist", "enemy", 1, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
             addLine(units, "mssr_fist", "enemy", 18, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "mssr_fist", "enemy", 14, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "mssr_fist", "enemy", 6, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "mssr_fist", "enemy", 4, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "mssr_fist", "enemy", 6, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
-            addLine(units, "mssr_fist", "enemy", 3, getRandomInteger(20, 870), getRandomInteger(20, 480), getRandomInteger(20, 870), getRandomInteger(20, 480));
+            
         } else if (scenarioKey === 'adriatic_finfog') {
             battleTitle.textContent = "The Battle for Fin-Fog - Adriatic Coast Offensive(the map is reversed, the east is on the left, and west is on the right)";
             currentAIBehavior = 'defensive';
@@ -1485,7 +1473,7 @@ else if (scenarioKey === "pelmenorezh") {
 
             // --- PLAYER (Mykhailian Navy & Ghoule Landing Army) ---
             addLine(units, "me_warship", "player", 5, 100, 150, 150, 350);
-            addLine(units, "ghoul_landing", "player", 20, 250, 100, 250, 450);
+            addLine(units, "ghoul_landing", "player", 35, 250, 100, 250, 450);
             addLine(units, "ghoul_landing", "player", 20, 300, 120, 300, 430);
         } else if (scenarioKey === 'pelmenskvsfaces') {
             battleTitle.textContent = "Second battle for Pelmensk. War of the Great Empire of Faces against the Memeworld";
@@ -1968,14 +1956,14 @@ addLine(units, "red_order_infantry", "enemy", 5-(Math.sqrt(currentWave)/2), 50, 
         
         let randX = getRandomInteger(100, 600);
         let randY = getRandomInteger(50, 350);
-        addLine(units, "floppa_rebel", "enemy", 20, randX, randY, randX + 250, randY + Math.random() * 100);
+        addLine(units, "floppa_rebel", "enemy", 18, randX, randY, randX + 250, randY + Math.random() * 100);
         
         let randX2 = getRandomInteger(50, 300);
         let randY2 = getRandomInteger(50, 450);
-        addLine(units, "floppa_ambusher", "enemy", 25, randX2, randY2, randX2 + 25, randY2 + 50);
+        addLine(units, "floppa_ambusher", "enemy", 5, randX2, randY2, randX2 + 25, randY2 + 50);
         
         if (currentWave % 3 === 0) {
-            addLine(units, "floppa_heavy_rebel", "enemy", 15, getRandomInteger(400, 850), getRandomInteger(100, 400), getRandomInteger(400, 850), getRandomInteger(100, 400));
+            addLine(units, "floppa_heavy_rebel", "enemy", 18, getRandomInteger(400, 850), getRandomInteger(100, 400), getRandomInteger(400, 850), getRandomInteger(100, 400));
         }
 
         let playerInfSize = 5 + (currentWave / 2);
