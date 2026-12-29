@@ -1287,11 +1287,11 @@ function startBattle(scenarioKey) {
             currentAIBehavior = 'aggressive';
             
             // --- ENEMY (Floppian Rebels - Chaotic Swarm) ---
-            addLine(units, "floppa_rebel", "enemy", 30, 400, 100, 400, 400);
-            addLine(units, "floppa_rebel", "enemy", 30, 500, 100, 500, 400);
+            addLine(units, "floppa_rebel", "enemy", 17, 400, 100, 400, 400);
+            addLine(units, "floppa_rebel", "enemy", 20, 500, 100, 500, 400);
             addLine(units, "floppa_heavy_rebel", "enemy", 15, 550, 150, 550, 350);
-            addLine(units, "floppa_ambusher", "enemy", 10, 600, 50, 800, 450);
-            addLine(units, "floppa_ambusher", "enemy", 10, 300, 50, 300, 450);
+            addLine(units, "floppa_ambusher", "enemy", 3, 600, 50, 800, 450);
+            addLine(units, "floppa_ambusher", "enemy", 3, 300, 50, 300, 450);
 
             // --- PLAYER (Mykhailian Empire Pacification Force) ---
             addLine(units, "human_infantry", "player", 20, 50, 100, 50, 400);
